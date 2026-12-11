@@ -1,0 +1,10 @@
+{
+  "framework": "Felder–Silverman (Active–Reflective)",
+  "model": "SVM",
+  "params": {
+    "clf__C": 10,
+    "clf__kernel": "linear"
+  },
+  "accuracy_test": 0.7949,
+  "macro_f1_test": 0.7833
+}

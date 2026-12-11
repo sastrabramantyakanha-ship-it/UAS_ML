@@ -1,0 +1,7 @@
+{
+  "framework": "Felder–Silverman (32 item)",
+  "model": "Random Forest",
+  "mae_test": 0.3641,
+  "rmse_test": 0.4428,
+  "r2_test": -0.0058
+}
